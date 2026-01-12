@@ -1,0 +1,1 @@
+The capabilities of Tonatiuh++ have been expanded to enable flux analysis directly on CAD designs, eliminating the need for external tools. Imported CAD models can be assigned different material properties, such as perfect absorber, specular surface, etc. Additionally, the results of the flux analysis can be exported for use in other software tools.
